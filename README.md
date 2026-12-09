@@ -1,4 +1,4 @@
-# Python to RAG: A 3-Month Learning Journey 🚀
+# Python to RAG: A 3-Month Learning Journey 
 
 Welcome to my **Python to RAG (Retrieval-Augmented Generation) learning journey!**
 
@@ -6,7 +6,7 @@ I have started learning Python from the fundamentals with the goal of understand
 
 This repository documents my learning progress over the next **3 months**. I will upload approximately **1–2 Jupyter notebooks every week**, covering concepts, practical examples, and code.
 
-## 🎯 Who Is This For?
+##  Who Is This For?
 
 This learning journey is especially for:
 
@@ -17,7 +17,7 @@ This learning journey is especially for:
 
 You don't need to be a complete programming beginner. Having basic programming knowledge will make this journey easier to follow.
 
-## 📚 Learning Roadmap
+##  Learning Roadmap
 
 The repository will grow week by week as I progress.
 
@@ -52,7 +52,7 @@ Basics-Python-to-RAG Journey/
 └── README.md
 ```
 
-## 🧑‍💻 How to Follow This Journey
+##  How to Follow This Journey
 
 1. Clone or download this repository.
 2. Open the notebooks using Jupyter Notebook or Google Colab.
@@ -60,7 +60,7 @@ Basics-Python-to-RAG Journey/
 4. Experiment with the code and practice the concepts yourself.
 5. Follow the weekly uploads to track the learning progress.
 
-## 🌱 My Goal
+##  My Goal
 
 My goal is not just to learn Python syntax but to develop a strong understanding of Python and use it as a foundation for building AI applications.
 
